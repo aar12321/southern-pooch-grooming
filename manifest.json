@@ -1,0 +1,37 @@
+{
+  "business": "Southern Pooch Grooming",
+  "vertical": "pet",
+  "category": "Pet groomer",
+  "city": "Anderson SC",
+  "slug": "southern-pooch-grooming",
+  "art_direction": "Forest green groomer; warm outdoor-friendly",
+  "theme_key": "forest-paw",
+  "layout_variant": 1,
+  "colors": {
+    "ink": "#1A2418",
+    "paper": "#F6F9F4",
+    "accent": "#4CAF50",
+    "secondary": "#FFB74D"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(864) 915-7425",
+    "address": "109 Sullivan Ln, Anderson SC 29625",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
